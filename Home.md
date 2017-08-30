@@ -2,7 +2,7 @@
 
 Saiba o que os analistas e testadores avaliam na aplicação
 
-{@img b-te1.JPG}
+
 
 
 -Limite máximo de campos (novo)
